@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int maxSubArray(vector<int>& nums) {
+    int maxSubArray(vector<int>& nums) { //kadanes algo for negative numbers in subarr problems 
         int maxi=INT_MIN;
         int sum=0;
         for(int i=0;i<nums.size();i++){
